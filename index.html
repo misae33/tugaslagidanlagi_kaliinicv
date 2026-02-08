@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Sandra Nifuji</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      font-family: 'Nunito', 'Quicksand', sans-serif;
+    }
+    
+    .section-card {
+      background: linear-gradient(135deg, #FFF9E6 0%, #FFFEF5 100%);
+      border: 2px dashed #FFE082;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .section-card:hover {
+      border-color: #FFD54F;
+      box-shadow: 0 8px 25px rgba(255, 193, 7, 0.2);
+      transform: translateY(-2px);
+    }
+    
+    .section-header {
+      cursor: pointer;
+      user-select: none;
+    }
+    
+    .section-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+    }
+    
+    .section-content.open {
+      max-height: 2000px;
+    }
+    
+    .arrow-icon {
+      transition: transform 0.3s ease;
+    }
+    
+    .arrow-icon.rotated {
+      transform: rotate(180deg);
+    }
+    
+    .profile-photo {
+      border: 4px solid #FFE082;
+      box-shadow: 0 8px 30px rgba(255, 193, 7, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .profile-photo:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 40px rgba(255, 193, 7, 0.4);
+    }
+    
+    .skill-tag {
+      background: linear-gradient(135deg, #FFF8E1 0%, #FFECB3 100%);
+      border: 1px solid #FFE082;
+      transition: all 0.2s ease;
+    }
+    
+    .skill-tag:hover {
+      background: linear-gradient(135deg, #FFECB3 0%, #FFE082 100%);
+      transform: translateY(-2px);
+    }
+    
+    .gallery-img {
+      transition: all 0.3s ease;
+      border: 3px solid #FFE082;
+    }
+    
+    .gallery-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(255, 193, 7, 0.3);
+    }
+    
+    .cute-border {
+      position: relative;
+    }
+    
+    .cute-border::before {
+      content: '~ ☆ ~';
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #FFF9E6;
+      padding: 0 10px;
+      color: #F9A825;
+      font-size: 14px;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .float-animation {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    @keyframes sparkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    
+    .sparkle {
+      animation: sparkle 2s ease-in-out infinite;
+    }
+    
+    .wave-bg {
+      background: 
+        radial-gradient(circle at 20% 80%, rgba(255, 224, 130, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 236, 179, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(255, 245, 157, 0.2) 0%, transparent 40%),
+        linear-gradient(180deg, #FFFDE7 0%, #FFF9C4 50%, #FFF59D 100%);
+    }
+    
+    .instagram-link {
+      color: #F9A825;
+      text-decoration: none;
+      border-bottom: 2px dotted #FFE082;
+      transition: all 0.2s ease;
+    }
+    
+    .instagram-link:hover {
+      color: #F57F17;
+      border-bottom-style: solid;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: #FFFDE7;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: #FFE082;
+      border-radius: 10px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FFD54F;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full wave-bg">
+  <div class="h-full w-full overflow-auto">
+   <div class="max-w-4xl mx-auto p-4 md:p-8"><!-- Header with Photo -->
+    <header class="text-center mb-8">
+     <div class="relative inline-block mb-6">
+      <div class="absolute -top-4 -left-4 text-2xl sparkle">
+       ✧
+      </div>
+      <div class="absolute -top-4 -right-4 text-2xl sparkle" style="animation-delay: 0.5s;">
+       ✧
+      </div>
+      <div class="absolute -bottom-4 -left-4 text-2xl sparkle" style="animation-delay: 1s;">
+       ✧
+      </div>
+      <div class="absolute -bottom-4 -right-4 text-2xl sparkle" style="animation-delay: 1.5s;">
+       ✧
+      </div><img src="https://i.ibb.co.com/QF47j6cc/Tak-berjudul-0.jpg" alt="Foto Sandra Nifuji" loading="lazy" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #FFE082 0%, #FFF59D 100%)'; this.alt='Foto tidak tersedia';" class="profile-photo w-40 h-40 md:w-48 md:h-48 rounded-full object-cover float-animation">
+     </div>
+     <h1 id="applicant-name" class="text-3xl md:text-4xl font-extrabold text-amber-700 mb-2">☆ Sandra Nifuji ☆</h1>
+     <p id="tagline" class="text-amber-600 font-semibold text-lg mb-4">✧ Fresh Graduate • Creative Designer ✧</p>
+     <div class="bg-white/60 backdrop-blur-sm rounded-2xl p-4 md:p-6 max-w-2xl mx-auto border-2 border-dashed border-amber-200">
+      <p class="text-amber-800 text-sm md:text-base leading-relaxed mb-4">Hai, saya Sandra seseorang yang baru saja melepas status sebagai pelajar yang saya jalani selama 12 tahun penuh. Saya selalu berimajinasi dan meluangkan isi kepala saya atau yang disebut ide untuk dijadikan sebagai hasil.</p>
+      <p class="text-amber-600 text-xs md:text-sm italic">Saya orang yang belajar berdasarkan pengalaman, tapi tidak menutupi bahwa saya juga senang dengan hal baru dan merupakan orang yang adaptif terhadap perubahan, termasuk perubahan kurikulum pendidikan yang saya hadapi selama masa sekolah penuh.</p>
+     </div>
+     <p class="text-amber-500 text-sm mt-4 font-medium">↓ Klik bagian di bawah untuk melihat lebih lanjut ↓</p>
+    </header><!-- Sections Container -->
+    <div class="space-y-4"><!-- Data Pribadi -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('personal')">
+       <div class="flex items-center gap-3"><span class="text-2xl">♡</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">DATA PRIBADI</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-personal">▽</span>
+      </div>
+      <div class="section-content" id="content-personal">
+       <div class="p-4 md:p-6 pt-0 grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100"><span class="text-amber-500 text-sm">☆ Nama</span>
+         <p class="text-amber-800 font-semibold">Sandra Nifuji</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100"><span class="text-amber-500 text-sm">☆ Tempat Lahir</span>
+         <p class="text-amber-800 font-semibold">Bandung, Jawa Barat</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100"><span class="text-amber-500 text-sm">☆ Tanggal Lahir</span>
+         <p class="text-amber-800 font-semibold">20 Maret 2008</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100"><span class="text-amber-500 text-sm">☆ Jenis Kelamin</span>
+         <p class="text-amber-800 font-semibold">Perempuan</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100"><span class="text-amber-500 text-sm">☆ Kewarganegaraan</span>
+         <p class="text-amber-800 font-semibold">Indonesia</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100"><span class="text-amber-500 text-sm">☆ MBTI</span>
+         <p class="text-amber-800 font-semibold">INFP 4w5</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 md:col-span-2"><span class="text-amber-500 text-sm">☆ Status</span>
+         <p class="text-amber-800 font-semibold">Fresh-Graduate / Belum Menikah</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Pendidikan -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('education')">
+       <div class="flex items-center gap-3"><span class="text-2xl">✎</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">PENDIDIKAN</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-education">▽</span>
+      </div>
+      <div class="section-content" id="content-education">
+       <div class="p-4 md:p-6 pt-0">
+        <h3 class="text-amber-600 font-bold mb-3 flex items-center gap-2"><span>◇</span> Formal</h3>
+        <div class="space-y-2 mb-6">
+         <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400 font-bold text-sm whitespace-nowrap">2014-2020</span>
+          <p class="text-amber-800">SD Negeri 1 Bantarujeug</p>
+         </div>
+         <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400 font-bold text-sm whitespace-nowrap">2020-2023</span>
+          <p class="text-amber-800">SMP Negeri 1 Rancamanyar</p>
+         </div>
+         <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400 font-bold text-sm whitespace-nowrap">2023-2026</span>
+          <div>
+           <p class="text-amber-800 font-semibold">SMA Negeri 2 Baleendah</p>
+           <p class="text-amber-600 text-sm">(Lulusan Kurikulum Percobaan)</p>
+           <p class="text-amber-500 text-xs mt-1">Nilai Rata-Rata: Adalah Pokoknya</p>
+          </div>
+         </div>
+        </div>
+        <h3 class="text-amber-600 font-bold mb-3 flex items-center gap-2"><span>◇</span> Non Formal</h3>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400 font-bold text-sm whitespace-nowrap">2015-2020</span>
+         <p class="text-amber-800">Madrasah (Kursus Mengaji)</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Keahlian -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('skills')">
+       <div class="flex items-center gap-3"><span class="text-2xl">☆</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">KEAHLIAN</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-skills">▽</span>
+      </div>
+      <div class="section-content" id="content-skills">
+       <div class="p-4 md:p-6 pt-0 flex flex-wrap gap-3"><span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ✧ Desain Grafis </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ✧ Editing Poster </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ✧ Bahasa Jepang (漢字 N5) </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ✧ Bahasa Korea (한글) </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ✧ Microsoft Excel </span>
+       </div>
+      </div>
+     </div><!-- Kontak -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('contact')">
+       <div class="flex items-center gap-3"><span class="text-2xl">✉</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">KONTAK</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-contact">▽</span>
+      </div>
+      <div class="section-content" id="content-contact">
+       <div class="p-4 md:p-6 pt-0 space-y-3">
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-center gap-3"><span class="text-xl">☏</span>
+         <div><span class="text-amber-500 text-sm">Telepon</span>
+          <p class="text-amber-800 font-semibold">0800</p>
+         </div>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-center gap-3"><span class="text-xl">✉</span>
+         <div><span class="text-amber-500 text-sm">Email</span>
+          <p class="text-amber-800 font-semibold">seraaav321@gmail.com</p>
+         </div>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-center gap-3"><span class="text-xl">◎</span>
+         <div><span class="text-amber-500 text-sm">Instagram</span>
+          <p><a href="https://www.instagram.com/seikoouz?igsh=cGxtZGMxaHl5dGht" target="_blank" rel="noopener noreferrer" class="instagram-link font-semibold"> @seikoouz </a></p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div><!-- Pengalaman -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('experience')">
+       <div class="flex items-center gap-3"><span class="text-2xl">✦</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">PENGALAMAN</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-experience">▽</span>
+      </div>
+      <div class="section-content" id="content-experience">
+       <div class="p-4 md:p-6 pt-0 space-y-2">
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400">◈</span>
+         <p class="text-amber-800">Wakil Ketua Ekstrakurikuler Japanese Club</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400">◈</span>
+         <p class="text-amber-800">PDD dalam Kegiatan Bakti Pelajar (Sebagai Publikasi dan Desain)</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400">◈</span>
+         <p class="text-amber-800">Bertugas Dalam Ide Pembuatan Logo</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400">◈</span>
+         <p class="text-amber-800">Berpartisipasi dalam memberi ide dalam kegiatan ekstrakurikuler kelompok</p>
+        </div>
+        <div class="bg-white/50 rounded-xl p-3 border border-amber-100 flex items-start gap-3"><span class="text-amber-400">◈</span>
+         <p class="text-amber-800">Sekretaris pada kegiatan</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Hobi -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('hobby')">
+       <div class="flex items-center gap-3"><span class="text-2xl">♪</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">HOBI</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-hobby">▽</span>
+      </div>
+      <div class="section-content" id="content-hobby">
+       <div class="p-4 md:p-6 pt-0 flex flex-wrap gap-3"><span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ♡ Membaca </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ♡ Belajar Bahasa Asing </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ♡ Gambar Digital </span> <span class="skill-tag px-4 py-2 rounded-full text-amber-700 font-semibold"> ♡ Membuat Karangan Cerita </span>
+       </div>
+      </div>
+     </div><!-- Karya & Penghargaan -->
+     <div class="section-card rounded-2xl overflow-hidden">
+      <div class="section-header flex items-center justify-between p-4 md:p-5" onclick="toggleSection('portfolio')">
+       <div class="flex items-center gap-3"><span class="text-2xl">✿</span>
+        <h2 class="text-xl md:text-2xl font-bold text-amber-700">KARYA &amp; PENGHARGAAN</h2>
+       </div><span class="arrow-icon text-amber-600 text-2xl" id="arrow-portfolio">▽</span>
+      </div>
+      <div class="section-content" id="content-portfolio">
+       <div class="p-4 md:p-6 pt-0 space-y-4"><!-- Sertifikat -->
+        <div class="bg-white/50 rounded-xl p-4 border border-amber-100">
+         <h4 class="text-amber-600 font-bold mb-3">☆ Sertifikat ☆</h4><img src="https://i.ibb.co.com/HTQBcBCk/images-27.jpg" alt="Sertifikat Sandra" loading="lazy" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #FFE082 0%, #FFF59D 100%)'; this.alt='Gambar tidak tersedia';" class="gallery-img w-full h-auto object-contain rounded-lg">
+        </div><!-- Desain Organisasi -->
+        <div class="bg-white/50 rounded-xl p-4 border border-amber-100">
+         <h4 class="text-amber-600 font-bold mb-3">☆ Desain Organisasi ☆</h4><img src="https://i.ibb.co.com/bMT5D0JJ/Screenshot-Instagram.jpg" alt="Desain Organisasi" loading="lazy" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #FFE082 0%, #FFF59D 100%)'; this.alt='Gambar tidak tersedia';" class="gallery-img w-full h-auto object-contain rounded-lg">
+        </div><!-- Ide Desain Logo -->
+        <div class="bg-white/50 rounded-xl p-4 border border-amber-100">
+         <h4 class="text-amber-600 font-bold mb-3">☆ Ide Desain Logo ☆</h4><img src="https://i.ibb.co.com/tMFm2bt1/Untitled.png" alt="Ide Desain Logo" loading="lazy" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #FFE082 0%, #FFF59D 100%)'; this.alt='Gambar tidak tersedia';" class="gallery-img w-full h-auto object-contain rounded-lg">
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Footer -->
+    <footer class="text-center mt-8 pb-8">
+     <div class="inline-block bg-white/60 backdrop-blur-sm rounded-full px-6 py-3 border-2 border-dashed border-amber-200">
+      <p class="text-amber-600 text-sm">✧ Terima kasih telah melihat CV saya ✧</p>
+      <p class="text-amber-400 text-xs mt-1">Made with ♡ by Sandra Nifuji © 2025</p>
+     </div>
+    </footer>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      applicant_name: 'Sandra Nifuji',
+      tagline: 'Fresh Graduate • Creative Designer'
+    };
+    
+    function toggleSection(sectionId) {
+      const content = document.getElementById(`content-${sectionId}`);
+      const arrow = document.getElementById(`arrow-${sectionId}`);
+      
+      if (content.classList.contains('open')) {
+        content.classList.remove('open');
+        arrow.classList.remove('rotated');
+        arrow.textContent = '▽';
+      } else {
+        content.classList.add('open');
+        arrow.classList.add('rotated');
+        arrow.textContent = '△';
+      }
+    }
+    
+    async function onConfigChange(config) {
+      const nameEl = document.getElementById('applicant-name');
+      const taglineEl = document.getElementById('tagline');
+      
+      if (nameEl) {
+        nameEl.textContent = `☆ ${config.applicant_name || defaultConfig.applicant_name} ☆`;
+      }
+      if (taglineEl) {
+        taglineEl.textContent = `✧ ${config.tagline || defaultConfig.tagline} ✧`;
+      }
+    }
+    
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+    
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['applicant_name', config.applicant_name || defaultConfig.applicant_name],
+        ['tagline', config.tagline || defaultConfig.tagline]
+      ]);
+    }
+    
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9caa248b8351f8f0',t:'MTc3MDU0MzM4Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
